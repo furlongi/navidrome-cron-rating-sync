@@ -16,7 +16,7 @@ class ApeTagger(Tagger):
             return None
 
         for key in tags.keys():
-            if key.lower() == Tagger.FMPS_KEY:
+            if key.lower() == Tagger.FMPS_KEY.lower():
                 return str(tags[key])
 
         return None
@@ -27,4 +27,4 @@ class ApeTagger(Tagger):
         for key in [k for k in tags.keys() if k.lower() == Tagger.FMPS_KEY]:
             del tags[key]
 
-        tags[Tagger.FMPS_KEY] = value
+        tags[Tagger.FMPS_KEY.lower()] = value

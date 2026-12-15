@@ -16,11 +16,11 @@ class AsfTagger(Tagger):
             return None
 
         for key, val in tags.items():
-            if key.lower() == Tagger.FMPS_KEY:
+            if key.lower() == Tagger.FMPS_KEY.lower():
                 return str(val)
 
         return None
 
     def write(self, audio, value):
         tags = self._tags(audio)
-        tags[Tagger.FMPS_KEY] = value
+        tags[Tagger.FMPS_KEY.lower()] = value
