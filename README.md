@@ -24,7 +24,7 @@ Only really needs to run
 
 
 ```
-python main.py -d --dry-run false
+python main.py -d
 ```
 
 The `-d` is for daily runs. Gets the last 2 days of rated songs and syncs them into the files. Navidrome has a `rated_at` timestamp that this utilizes.
