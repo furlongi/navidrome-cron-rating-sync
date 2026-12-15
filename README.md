@@ -1,0 +1,1 @@
+# navidrome-cron-rating-sync
